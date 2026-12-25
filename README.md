@@ -244,10 +244,6 @@ These are potential improvements and are not part of the currently documented fe
 - **LinkedIn:** https://www.linkedin.com/in/om-baisane
 - **Email:** ombaisane29@gmail.com
 
-## 📜 License
-
-This project is licensed under the MIT License. See the `LICENSE` file for details.
-
 ---
 
 A full-stack project exploring real-time systems, authentication, and collaborative task management.
